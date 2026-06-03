@@ -1,2 +1,0 @@
-# Arenify
-Docs
